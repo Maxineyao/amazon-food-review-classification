@@ -1,0 +1,6 @@
+*.csv
+*.pkl
+data/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
